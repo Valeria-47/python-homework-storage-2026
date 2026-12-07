@@ -9,11 +9,12 @@ def uniq(numb):
     :return: True, если все числа различны, иначе False.
     """
     return len(numb) == len(set(numb))
+
 if __name__ == '__main__':
     print('Введите последовательность чисел через пробел или запятую\n')
     while True:
         res_stringi: str= input().strip()
-        if res_stringi.lower() == 'стоп':
+        if res_stringi.lower() == '':
             break
         res_stringi = res_stringi.replace(',',' ' )
         parts= res_stringi.split()

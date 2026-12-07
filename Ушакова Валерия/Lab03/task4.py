@@ -14,7 +14,7 @@ def my_reduce(func, iterable, initializer=None):
     :raises TypeError: Если список пустой, а стартовое значение не передали.
     """
     it = iter(iterable)
-    if initializer is None:
+    if not initializer:
         try:
             value = next(it)
         except StopIteration:

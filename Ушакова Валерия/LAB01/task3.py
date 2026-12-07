@@ -4,6 +4,7 @@
 VOWELS = 'уеыаоэяиюeyuoa'
 CONSONANTS = 'йцкншщзхъфвпрлджчсмтбqwrtpsdfghkjlzxcvbnm'
 PROB = ' '
+
 if __name__ == '__main__':
         print('Введите строку слов')
         while True:

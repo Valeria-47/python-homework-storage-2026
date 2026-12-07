@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+COUNT=3
 
 
 def repeat(n: int):
@@ -28,7 +29,7 @@ def repeat(n: int):
     return decorator
 
 
-@repeat(3)
+@repeat(COUNT)
 def say_hello(name: str) -> str:
     """
     Простая функция, которая просто здоровается с человеком.

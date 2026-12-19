@@ -15,7 +15,7 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description='Утилита поиска данных в тексте')
     parser.add_argument('mode', choices=MODES.keys(), help='Режим поиска')
     parser.add_argument('input_file', help='Путь к входному файлу')
-    parser.add_argument('--output', default=None, help='Путь к выходному файлу')
+    parser.add_argument('--output', help='Путь к выходному файлу')
 
     args = parser.parse_args()
 
